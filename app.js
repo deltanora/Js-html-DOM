@@ -4,15 +4,19 @@
 //devdocs.io nepieciešams iepējot (enable) sadaļu "Web APIs", jo ar Javascript sadaļu vien nepietiks.
 //Atslēgas vārdi: document, addEventListener, value, getElementById, innerHTML
 
-const calcButton = document.getElementById("calc-button");
-const radiusInput = document.getElementById("radiusInput");
-const outputContainer = document.getElementById("output");
+const calcButton = document.getElementById("calcButton");
+const radiusInput = document.getElementById("inputField");
+const outputContainer = document.getElementById("result-container");
 
-console.log(radiusInput);
+console.log(calcButton, inputField);
 
-calcButton.addEventListener('click', handleClick);
+calcButton.addEventListener('click', listenerFunction);
 
-function handleClick() {
-    outputContainer.innerText = 2 * 3.14 * radiusInput.value;
+function listenerFunction() {
+    let radius =  inputField.value;
+    let area = PI * radius * radius;
+    let circumfierence = 2 * PI * radius;
+    resultContainer.innerHTML = `Laukums: ${area}; R.L garums: ${circumfierence}`;
+
 }
 
